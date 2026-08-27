@@ -134,7 +134,7 @@
   }
 
   /* CLASSES */
-  .class-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .class-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
   @media (max-width:900px){.class-grid{grid-template-columns:1fr;}}
   .class-card{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
@@ -156,6 +156,13 @@
     margin-top:4px;text-align:center;padding:10px;border-radius:9px;
     border:1.5px dashed var(--line);color:var(--muted);font-weight:700;font-size:0.85rem;
   }
+  .class-card .syllabus-link{
+    margin-top:4px;text-align:center;padding:10px;border-radius:9px;
+    border:1.5px solid var(--accent-light);background:var(--accent-light);
+    color:var(--accent-dark);font-weight:700;font-size:0.85rem;display:block;
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .class-card .syllabus-link:hover{background:var(--accent);border-color:var(--accent);color:#fff;}
 
   /* HOW WE WORK */
   .expect-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
@@ -210,7 +217,7 @@
     <div class="navlinks">
       <a href="#about">About</a>
       <a href="#classes">My Classes</a>
-      <a href="#how-we-work">How We Work</a>
+      <a href="#how-we-work">Expectations</a>
       <a href="#resources">Resources</a>
       <a href="#contact">Contact</a>
     </div>
@@ -222,7 +229,7 @@
     <div>
       <div class="eyebrow">2026&ndash;2027 School Year</div>
       <h1>Welcome to Math with <span>Mr. Sklar</span></h1>
-      <p class="lead">Geometry &middot; Financial Algebra &middot; Foundations of Algebra at Universal Audenried Charter High School. Everything you need &mdash; schedules, Google Classroom codes, syllabi, and how to reach me &mdash; lives right here.</p>
+      <p class="lead">Algebra II &middot; Algebra Statistics &middot; Essentials of Algebra &middot; Fundamentals of Math at Universal Audenried Charter High School. Everything you need &mdash; schedules, syllabi, and how to reach me &mdash; lives right here.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="#classes">See My Classes</a>
         <a class="btn btn-ghost" href="#contact">Get in Touch</a>
@@ -236,7 +243,7 @@
         <div class="fact"><span class="k">School</span><span class="v">Universal Audenried Charter HS</span></div>
         <div class="fact"><span class="k">Room</span><span class="v">B308</span></div>
         <div class="fact"><span class="k">Email</span><span class="v" style="font-weight:600;">shaisklar@uarockets.org</span></div>
-        <div class="fact"><span class="k">Office Hours</span><span class="v placeholder">TBD</span></div>
+        <div class="fact"><span class="k">Office Hours</span><span class="v">3:22&ndash;3:45</span></div>
       </div>
     </div>
   </div>
@@ -250,7 +257,7 @@
     </div>
     <div class="about-body">
       <p>I am originally from Evanston, Illinois, and I am a graduate of Drexel University. I am proud to teach at Universal Audenried Charter High School, where my goal every day is simple: help every scholar build the confidence, skills, and habits they need to succeed &mdash; in math class and far beyond it.</p>
-      <p>This year I teach Geometry, Financial Algebra, and Foundations of Algebra. All of my classrooms run on the same core ideas: show up, stay engaged, work hard, and never be afraid to ask questions or fail.</p>
+      <p>This year I teach Algebra II, Algebra Statistics, Essentials of Algebra, and Fundamentals of Math. All of my classrooms run on the same core ideas: show up, stay engaged, work hard, and never be afraid to ask questions or fail.</p>
       <p>Outside of the classroom, I enjoy reading, playing pickleball, and watching baseball and football. I believe those same interests &mdash; curiosity, teamwork, persistence, and a willingness to keep learning &mdash; are qualities that help us grow both inside and outside the classroom.</p>
       <div class="quote">ABWOS &mdash; Always Be Working On Something. Effort and persistence are more important than perfection. You are here to grow.</div>
     </div>
@@ -262,47 +269,64 @@
     <div class="section-head">
       <div class="kicker">2026&ndash;2027 Courses</div>
       <h2>My Classes</h2>
-      <p>Each course below has its own syllabus and Google Classroom code. Details are updated as the school year begins.</p>
+      <p>Each course below has its own syllabus. Details are updated as the school year begins.</p>
     </div>
     <div class="class-grid">
 
       <div class="class-card">
         <div class="class-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l9 18 9-18"/><path d="M3 3l18 0"/><circle cx="12" cy="9" r="1.4" fill="currentColor" stroke="none"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 21V3"/><path d="M5 19c3-9 6-13 8-13s5 4 8 13"/></svg>
         </div>
-        <h3>Geometry</h3>
-        <p class="desc">An exploration of shapes, space, and reasoning &mdash; from proofs and constructions to area, volume, and the Pythagorean theorem. Students build the logical thinking skills that carry into every higher-level math course.</p>
+        <h3>Algebra II</h3>
+        <p class="desc">A continuation of Algebra I that deepens students' algebraic knowledge and skills &mdash; covering linear functions, linear inequalities, quadratic functions, polynomials, statistics, and probability. Students leave able to reason, solve, and represent equations and inequalities numerically and graphically.</p>
         <div class="class-meta">
-          <div><span class="k">Period</span><span class="v placeholder">Add period</span></div>
-          <div><span class="k">Classroom Code</span><span class="v placeholder">Add code</span></div>
+          <div><span class="k">Period</span><span class="v">3rd</span></div>
+          <div><span class="k">Grade Level</span><span class="v">Sophomores</span></div>
+          <div><span class="k">Term</span><span class="v">Full Year</span></div>
         </div>
-        <div class="syllabus-btn">Syllabus coming soon</div>
+        <a class="syllabus-link" href="algebra-ii-syllabus.pdf" target="_blank" rel="noopener">View Syllabus &rarr;</a>
       </div>
 
       <div class="class-card">
         <div class="class-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
         </div>
-        <h3>Financial Algebra</h3>
-        <p class="desc">Real-world math for real life &mdash; budgeting, banking, credit, taxes, and investing, all built on a foundation of algebraic thinking. Students leave ready to make informed financial decisions.</p>
+        <h3>Algebra Statistics</h3>
+        <p class="desc">A practical course connecting algebra to everyday finances &mdash; earning, spending, saving, borrowing, and investing. Students build the math and money skills they'll use long after graduation.</p>
         <div class="class-meta">
-          <div><span class="k">Period</span><span class="v placeholder">Add period</span></div>
-          <div><span class="k">Classroom Code</span><span class="v placeholder">Add code</span></div>
+          <div><span class="k">Period</span><span class="v">1st</span></div>
+          <div><span class="k">Grade Level</span><span class="v">Seniors</span></div>
+          <div><span class="k">Term</span><span class="v">Full Year</span></div>
         </div>
-        <div class="syllabus-btn">Syllabus coming soon</div>
+        <a class="syllabus-link" href="algebra-statistics-syllabus.pdf" target="_blank" rel="noopener">View Syllabus &rarr;</a>
       </div>
 
       <div class="class-card">
         <div class="class-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20V13"/></svg>
         </div>
-        <h3>Foundations of Algebra</h3>
-        <p class="desc">The building blocks of algebraic thinking &mdash; variables, expressions, equations, and functions &mdash; designed to build confidence and set scholars up for success in Algebra I and beyond.</p>
+        <h3>Essentials of Algebra</h3>
+        <p class="desc">A skills-building course that strengthens the foundations every math student needs while reviewing key concepts for the Algebra Keystone Exam. Students build the confidence and fluency to succeed in Algebra and beyond.</p>
         <div class="class-meta">
-          <div><span class="k">Period</span><span class="v placeholder">Add period</span></div>
-          <div><span class="k">Classroom Code</span><span class="v placeholder">Add code</span></div>
+          <div><span class="k">Period</span><span class="v">4th &amp; 5th</span></div>
+          <div><span class="k">Grade Level</span><span class="v">Juniors</span></div>
+          <div><span class="k">Term</span><span class="v">Semester 1</span></div>
         </div>
-        <div class="syllabus-btn">Syllabus coming soon</div>
+        <a class="syllabus-link" href="essentials-of-algebra-syllabus.pdf" target="_blank" rel="noopener">View Syllabus &rarr;</a>
+      </div>
+
+      <div class="class-card">
+        <div class="class-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <h3>Fundamentals of Math</h3>
+        <p class="desc">A skills-building course that strengthens the foundations every math student needs while reviewing key concepts for the Algebra Keystone Exam. Students build the confidence and fluency to succeed in Algebra and beyond.</p>
+        <div class="class-meta">
+          <div><span class="k">Period</span><span class="v">8th</span></div>
+          <div><span class="k">Grade Level</span><span class="v">Sophomores</span></div>
+          <div><span class="k">Term</span><span class="v">Semester 1</span></div>
+        </div>
+        <a class="syllabus-link" href="fundamentals-of-math-syllabus.pdf" target="_blank" rel="noopener">View Syllabus &rarr;</a>
       </div>
 
     </div>
@@ -313,8 +337,8 @@
   <div class="wrap">
     <div class="section-head">
       <div class="kicker">Classroom Culture</div>
-      <h2>How We Work Together</h2>
-      <p>The same four expectations apply in all of my classes, every day.</p>
+      <h2>Classroom Expectations</h2>
+      <p>The classroom is best run when we work together and follow these expectations, every day.</p>
     </div>
     <div class="expect-grid">
       <div class="expect-card">
@@ -350,8 +374,8 @@
     </div>
     <div class="res-grid">
       <div class="res-card">
-        <h4>&#128231; Office Hours</k>
-        <p>Drop by with questions or to make up work. Times are posted at the top of this page and in Google Classroom.</p>
+        <h4>&#128231; Office Hours</h4>
+        <p style="font-weight:400;">Drop by with questions or to make up work. Times are posted at the top of this page and in Google Classroom.</p>
         <a class="link" href="mailto:shaisklar@uarockets.org">Email to schedule &rarr;</a>
       </div>
       <div class="res-card">
@@ -379,7 +403,7 @@
         <div class="contact-item"><span class="k">Email</span><span>shaisklar@uarockets.org</span></div>
         <div class="contact-item"><span class="k">Alt. Email</span><span>ssklar@universalcompanies.org</span></div>
         <div class="contact-item"><span class="k">School</span><span>Universal Audenried Charter HS</span></div>
-        <div class="contact-item"><span class="k">Office Hours</span><span class="placeholder" style="color:rgba(255,255,255,0.85);">TBD</span></div>
+        <div class="contact-item"><span class="k">Office Hours</span><span>3:22&ndash;3:45</span></div>
       </div>
     </div>
   </div>
